@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Convenios Internacionales</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+
+            background: linear-gradient(
+                    135deg,
+                    #DDD0D2,
+                    #E4D5CF,
+                    #E3E3C2,
+                    #C8E694,
+                    #B2D9D3);
+        }
+
+        .tarjeta {
+            width: 85%;
+            max-width: 800px;
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.35);
+            backdrop-filter: blur(15px);
+
+            padding: 50px;
+            border-radius: 30px;
+
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+
+            animation: aparecer 1.5s ease;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #4A5D4E;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+
+        p {
+            color: #333;
+            line-height: 1.8;
+            font-size: 1.1em;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 30px;
+            text-decoration: none;
+
+            background: #C8E694;
+            color: #3A4A3F;
+
+            padding: 15px 35px;
+            border-radius: 50px;
+
+            font-weight: bold;
+
+            transition: 0.4s;
+        }
+
+        .boton:hover {
+            background: #B2D9D3;
+            transform: translateY(-5px);
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="tarjeta">
+
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3">
+
+        <h1>Convenios Internacionales Contra la Ciberdelincuencia</h1>
+
+        <p>
+            Investigación académica sobre los principales convenios
+            internacionales que buscan prevenir, sancionar y combatir
+            los delitos informáticos mediante la cooperación entre países.
+        </p>
+
+        <a href="info.html" class="boton">
+            Ver Más Detalles
+        </a>
+
+    </div>
+
+</body>
+
+</html>
